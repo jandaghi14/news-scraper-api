@@ -44,6 +44,9 @@ async def parse_page(main_url, session):
     html = await fetch_single_url(main_url, session)
     soup= BeautifulSoup(html, 'lxml')
     main_wrapper = soup.find('div' , class_='main-wrapper')
+    if not main_wrapper:
+        print(f"No main-wrapper found at {main_url}")
+        return []
     ul = main_wrapper.find('ul' , class_='newsList2')        
     newses = ul.find_all('li')
     for news in newses:

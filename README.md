@@ -24,7 +24,7 @@ A Flask-based REST API that scrapes news articles from Persian news websites, st
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/news-scraper-api.git
+git clone https://github.com/jandaghi14/news-scraper-api.git
 cd news-scraper-api
 ```
 
@@ -128,7 +128,7 @@ This project was built as part of a Python learning journey, focusing on:
 
 ## Author
 
-**Your Name**
+**Ali Jandaghi**
 - GitHub: [@jandaghi14](https://github.com/jandaghi14)
 - LinkedIn: [Your LinkedIn](https://linkedin.com/in/ali-jandaghi-9a3188b1)
 
